@@ -1,0 +1,9 @@
+{
+  "name": "LIFE SYSTEM",
+  "short_name": "LIFE SYSTEM",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050914",
+  "theme_color": "#050914",
+  "description": "Your personal offline life RPG system"
+}
